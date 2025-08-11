@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lễ tốt nghiệp của Minh Hoàng</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #003366, #00ccff);
+        color: white;
+        overflow-x: hidden;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 200%;
+        height: 200%;
+        background-image: 
+            linear-gradient(white 1px, transparent 1px),
+            linear-gradient(90deg, white 1px, transparent 1px);
+        background-size: 40px 40px;
+        opacity: 0.05;
+        animation: moveGrid 20s linear infinite;
+        z-index: 0;
+    }
+
+    @keyframes moveGrid {
+        from {transform: translate(0, 0);}
+        to {transform: translate(-40px, -40px);}
+    }
+
+    .card {
+        position: relative;
+        z-index: 1;
+        max-width: 600px;
+        margin: 80px auto;
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 20px;
+        padding: 40px;
+        text-align: center;
+        box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+        backdrop-filter: blur(10px);
+        animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    h1 {
+        font-size: 2.2em;
+        margin-bottom: 20px;
+        color: #00ffff;
+        text-shadow: 0 0 10px #00ffff;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from {text-shadow: 0 0 10px #00ffff;}
+        to {text-shadow: 0 0 25px #00ccff;}
+    }
+
+    p {
+        font-size: 1.2em;
+        margin: 10px 0;
+        line-height: 1.6;
+    }
+
+    .icon {
+        font-size: 1.5em;
+        margin-right: 8px;
+        color: #00ffff;
+    }
+
+    .highlight {
+        color: #00ffff;
+        font-weight: bold;
+        animation: blink 1.5s infinite;
+    }
+
+    @keyframes blink {
+        50% {opacity: 0.6;}
+    }
+
+    iframe {
+        border: none;
+        margin-top: 20px;
+        width: 100%;
+        height: 600px;
+        border-radius: 10px;
+    }
+</style>
+</head>
+<body>
+    <div class="card">
+        <h1>🎓 Lễ tốt nghiệp Minh Hoàng 🎓</h1>
+        <p><span class="icon">⏰</span>Thời gian: <span class="highlight">10h sáng</span></p>
+        <p><span class="icon">📅</span>Ngày: <span class="highlight">Chủ Nhật, 17/08/2025</span></p>
+        <p><span class="icon">🏫</span>Địa điểm: Hội trường tầng 3, nhà A11<br>Đại học Công Nghiệp Hà Nội</p>
+        <p style="margin-top: 30px;">✨ Hân hạnh được mời bạn đến tham dự buổi lễ trọng đại này ✨</p>
+
+        <!-- Form xác nhận tham dự -->
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfdTBQVp4kktjxoHgDq7Vc_M0C7OExcmWFMLUxt0wnRsNlngQ/viewform?usp=sharing&ouid=117770021028338309451">Đang tải…</iframe>
+    </div>
+</body>
+</html>
